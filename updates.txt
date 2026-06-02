@@ -1,0 +1,195 @@
+09/02/2026 – Basic Information
+How It Works:
+Teams build and deploy their own autonomy stack and compete through a series of digital and physical qualifiers, leading up to the AI Grand Prix in Ohio/US in November 2026.
+
+Why it might be relevant:
+$500,000 prize pool
+Competition against the strongest AI and robotics teams worldwide
+Direct exposure and hiring opportunities with Anduril Industries
+Worldwide media coverage
+
+12/02/2026 – Milestones, Challenge, Task
+Key Competition Milestones: The Path to the AI Grand Prix
+1st Virtual Qualifier | Opens in May 2026
+2nd Virtual Qualifier | Opens in June 2026
+Physical Qualifier & AI Grand Prix | September and November 2026
+
+The virtual qualifiers are the gateway to the next stages.
+We’ll share exact dates and submission details in the coming weeks.
+
+The Challenge: What Teams Need to Build
+The task is to develop an autonomous system that can navigate a drone through a sequence of gates inside a virtual environment, as fast as possible.
+
+This means the software needs to handle:
+
+Gate recognition: Detect and locate gates in the virtual environment using available sensor data and a visual data feed. Gates will mostly be standardized.
+Drone control: Command the drone’s flight dynamics (speed, orientation, thrust) with precision. There will be a balance to be found between speed and accuracy.
+Path planning & navigation: Plot and follow an efficient route through all gates in the correct order, under realistic physical limitations of the drone’s capabilities.
+
+The goal is simple: complete all gates in the shortest time possible. The fastest time wins.
+
+There are no shortcuts: no manual control, no hardware advantages. It’s all about the quality of the code. We have an open-minded approach to the type of the intelligence teams want to apply to the challenge, with the final time being the ultimate decider. Out-of-the-box thinking is explicitly encouraged. We will continue to release information about the requirements / interfaces as the qualifier gets closer.
+
+19/02/2026 – Virtual Qualifier 1 Information, Framework, Code Submission and Ownership
+What Virtual Qualifier 1 Looks Like:
+The first qualifier will take place inside a virtual environment designed to focus purely on autonomy performance. No visual gimmicks.
+
+Teams can expect:
+A structured 3D racecourse with a defined number of standardized gates.
+Clear gate sequencing — all gates must be passed in the correct order.
+Realistic drone physics and flight dynamics.
+A time-based scoring system — fastest valid run wins but the main goal is to pass all gates.
+
+The emphasis is on precision, stability, and speed under realistic physical constraints.
+
+Technical Framework & Code Submission:
+Round 1 will be executed through a Windows-based downloadable application built on DCL’s competition platform. Exact hardware requirements will be communicated in the upcoming newsletters, but a recent mid-tier PC with a dedicated graphics card should generally do. We will make sure that the team with the best coding skills is fastest, not the one with the most hardware budget.
+
+Team task:
+Prepare a Python-based autonomy stack, which will be integrated into the simulator and executed in a controlled evaluation environment. In the coming weeks, we will provide more information on interface specifications, input/output definitions, detailed submission instructions, exact opening & deadline dates, etc.
+
+Code Ownership — Important Clarification:
+We’ve received several questions regarding intellectual property. Teams retain full ownership of their algorithm, source code, and documentation. By submitting the entry, teams grant the AI Grand Prix permission to use their code strictly for operating, monitoring, and judging the competition and only for the duration of the competition period. We will use this access to monitor the code to avoid cheating, exploitation and human interference, but there is no transfer of IP to Anduril or any founding partner.
+
+Entry Fee:
+We would like to emphasize again that there are no entry fees for teams. However, each participating team is responsible for covering its own expenses related to the AI Grand Prix, including travel, accommodation, and any additional costs incurred.
+
+26/02/2026 – First Technical Specifications & Platform Details for the Virtual Qualifier
+Preliminary Interface Specifications
+The simulation environment will provide:
+
+Telemetry data (Starting position, velocity, orientation)
+Forward-facing visual data stream
+For the Virtual Qualifier 1: The environment will be desaturated with lower complexity, and the gates will be highlighted, allowing for a high signal-to-noise ratio. Visual guidance aids may be active.
+For the Virtual Qualifier 2: The environment will be more complex, with lighting and other distractions to reduce signal-to-noise ratio and increase the complexity of the pathfinding. Visual guidance aids will be off.
+Classical drone control commands (Throttle, Roll, Pitch, Yaw)
+A Python API interface – Python 3.14.2 is confirmed to work, but we will not limit teams in the options. External libraries, compilers, and acceleration layers are permitted. The use of AI coding tools is also permitted.
+
+The API will not provide:
+
+Depth information of any kind. This is consistent with the physical drone later in the competition, which will also not provide depth information
+Engine speeds: Direct access to Engine RPMs is also not given
+Battery SoC: The state of charge of the (virtual and physical) battery is not provided. Battery performance will not be a limiting factor.
+The interface will not allow active steering commands from the user, even for training rounds / machine learning improvements.
+
+The system is built to ensure that coding skill determines performance — not hardware budget. All teams compete under identical simulated physics and hardware conditions. Performance will be determined by code quality — not infrastructure. A more detailed interface documentation package will follow soon.
+
+
+Platform Access
+The Virtual Qualifier will run via a Windows-based downloadable application on DCL’s platform.
+
+Minimum hardware requirements:
+
+To run the simulator and competitive code, a Windows machine shall meet the following minimum requirements:
+
+CPU: Intel Core I5-10400F or AMD Ryzen 5 3600
+GPU: Nvidia RTX 2060 Super or AMD 9060XT
+16 GB of RAM
+60 GB Storage
+
+05/03/2026 – Official Tech Specs and Fair Play & Competition Boundaries
+Official Tech Specs
+The official technical specifications for the Virtual Qualifier 1 will be released on 19th of March.
+
+This documentation will include the finalized interface description, environment parameters, and additional technical details for the simulator environment. It will serve as the reference document for teams preparing their autonomy stack.
+
+Fair Play & Competition Boundaries
+As a reminder, the competition is designed to evaluate autonomous systems under identical conditions. To ensure fair play, the following rules apply:
+
+No human interaction during runs
+No rewriting or altering game files
+No color changes, screen tricks, or disabling collision detection
+
+The competition is designed so that the performance of your software and autonomy stack alone determine the results.
+
+19/03/2026 – Official Tech Specs
+This tech spechs will serve as the reference for developing and submitting your solution for the virtual qualifiers.
+
+Please note that the technical specifications may be updated in the coming weeks with clarifications and additional details. The teams will be notified whenever a new version is released. The specifications are designed to guide the teams toward working solutions, but there are no restrictions on the software stack teams choose to use.
+
+Performance will be determined purely by the quality and effectiveness of the code.
+
+If teams have any technical questions while reviewing the specifications, please feel free to reach out directly. We will also compile commonly asked questions and publish them in the FAQ section.
+260318_Technical_Spec_0001.pdf 
+
+Simulator Access & Credentials
+Access credentials for the simulator will be shared shortly before the start of Virtual Qualifier 1, together with setup instructions, including:
+
+Download access to the simulation environment
+Installation and configuration guidelines
+Instructions on how to connect to the simulator
+
+Competition Timeline
+Virtual Qualifier 1: Launch in May, open until the end of Virtual Qualifier 2
+Virtual Qualifier 2: Launch in June, open until mid to late July
+Physical Qualifier: September (California, USA)
+Grand Prix Final: November (Ohio, USA)
+
+Competition Structure
+Virtual Qualifier 1: Short, simplified simulator course (focus on successful completion)
+Virtual Qualifier 2: Longer and more complex simulator course (fastest time counts)
+Physical Qualifier: Real drones, controlled environment (no audience)
+Grand Prix: Real drones under race conditions with environmental distractions and audience
+Technical specifications currently cover only the Virtual Qualifier and will be expanded in future updates
+
+Environment & Course
+Same course for all teams within each qualifier (no changes during the round)
+Virtual Qualifier 1: Minimal distractions, clear gate visibility
+Virtual Qualifier 2: Increased complexity (lighting changes, 3D objects, obstacles)
+Gates are visually distinguishable and consistent within each round
+Expect elevation changes – this is a full 3D racing environment
+
+Simulator & Environment Insights
+The simulator will be provided as a downloadable package and runs locally
+An active internet connection is required (anti-cheat measures)
+Windows is supported (Linux is not working)
+Teams can run multiple instances in parallel
+Gates remain consistent within each qualifier but change positions between Virtual Qualifier 1 and 2
+Start and finish gate may differ slightly
+Non-gated objects may be present in the environment
+Number of gates: VQ1 < 10, VQ2 < 20
+Full 3D environment with elevation changes
+
+Rules & Performance
+Unlimited attempts within the qualification window
+Virtual Qualifier 1: Focus on completion
+Virtual Qualifier 2: Fastest valid time counts
+Maximum run time: 8 minutes per attempt
+Gates must be passed in the correct order
+
+Data & Control Interface
+Inputs: FPV visual stream + telemetry
+Outputs: Standard drone control (Throttle, Roll, Pitch, Yaw)
+No GPS or absolute positioning provided
+No depth data or additional sensor shortcuts available
+Camera details will be shared before the physical stage
+
+Software & Fair Play
+Any software stack, tools, or frameworks can be used
+Code must be accessible for review if required
+No human interaction during runs
+Any manipulation or unfair advantage leads to disqualification
+
+Participation & Eligibility
+Internships or contractor roles with partners are allowed
+Full-time employees of founding partners are not eligible
+Each participant can only be part of one team
+
+21/04/2026 - Team Registration Opening
+Your registration is already set up as a team registration, with the registered email’s account holder as the team lead.
+
+The team registration platform will open soon. This will allow you to activate your account, structure your team, and finalize your roster ahead of the competition phase.
+
+The process will be as follows:
+
+Receive the invitation to activate your lead account
+Set up your password
+Verify your email
+Create your account
+Invite your team members
+Submit your team roster
+
+Please note that each participant can only be part of one team, so multiple registrations across teams are not permitted.
+
+We recommend coordinating early within your team to ensure a smooth setup. Please note that you will still be able to update your team members after submitting your roster and even after the Virtual Qualifier has opened. The only change that requires contacting the AI Grand Prix team directly is a change of the team lead.
+
